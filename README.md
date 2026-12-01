@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Ali Afzal Yousuf — AI Systems Architect & Researcher" width="880">
+<img src="assets/banner.svg" alt="Ali Afzal Yousuf — AI Engineer, Founder of Astrameld" width="880">
 
 <br><br>
 
@@ -14,12 +14,11 @@
 
 ## `~/about`
 
-**AI Systems Architect** · **M.Sc. AI Researcher** [@FAU Erlangen-Nürnberg](https://www.fau.eu)  
-Technical Operations [@Astrameld](https://astrameld.com) (International / Pakistan) · Erlangen, Germany
+**AI Engineer** · Founder of **[Astrameld](https://astrameld.com)** · M.Sc. AI [@FAU Erlangen-Nürnberg](https://www.fau.eu) · Erlangen, Germany
 
 I design high-throughput AI systems, retrieval pipelines, and autonomous agent architectures that bridge cutting-edge research with production-grade engineering. My work focuses on **dense vector embeddings, SIMD acceleration, multi-agent sandboxing, and evaluation frameworks for LLM retrieval systems**.
 
-Currently conducting research as an **M.Sc. in Artificial Intelligence** student at **Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)** while directing technical operations for **[Astrameld](https://astrameld.com)** (serving enterprise and mid-market partners globally across US/UK/GCC).
+Currently conducting research as an **M.Sc. in Artificial Intelligence** student at **Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)** while running **[Astrameld](https://astrameld.com)**, an AI automation agency that builds websites, WhatsApp AI agents and workflow automation for clients in the US, UK and GCC (results: 2x lead capture for Pace Motors, -95% manual data entry at Gracewell DME).
 
 <div align="center"><img src="assets/divider.svg" width="880" alt=""></div>
 
